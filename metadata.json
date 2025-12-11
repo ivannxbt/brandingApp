@@ -1,0 +1,5 @@
+{
+  "name": "BrandGenius AI",
+  "description": "A comprehensive brand identity generator that creates logos, color palettes, and typography pairings using Gemini 3 Pro.",
+  "requestFramePermissions": []
+}
